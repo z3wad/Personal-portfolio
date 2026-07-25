@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <!-- SEO & Meta Tags -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="[YOUR NAME] - Premium Portfolio. Senior Frontend Engineer and UI/UX Designer.">
+    <meta name="keywords" content="[YOUR NAME], Portfolio, Frontend Engineer, UI/UX Designer, Web Developer">
+    <meta property="og:title" content="[YOUR NAME] | Portfolio">
+    <meta property="og:description" content="Senior Frontend Engineer and Creative Developer">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    
+    <title>Zaid  </title>
+    
+    <!-- Fonts: Inter for a clean, Linear/Vercel-like look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Mouse Glow Effect -->
+    <div class="mouse-glow"></div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress" id="scrollProgress"></div>
+    </div>
+
+    <!-- Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo" aria-label="Home"></a>
+            
+            <nav class="nav-links" id="navLinks">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#certificates" class="nav-link">Certificates</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="[YOUR RESUME LINK]" class="btn-primary btn-sm nav-btn" target="_blank" rel="noopener">Resume</a>
+            </nav>
+
+            <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO SECTION -->
+        <section id="home" class="hero">
+            <div class="hero-background">
+                <div class="shape shape-1 floating"></div>
+                <div class="shape shape-2 floating-slow"></div>
+            </div>
+            <div class="container hero-container grid-2-col">
+                <div class="hero-content" data-reveal="fade-up">
+                    <p class="greeting">Hello, I'm</p>
+                    <h1 class="hero-title">Zaid Khaled</h1>
+                    <h2 class="hero-subtitle"><span class="typing-text" id="typingText"></span><span class="cursor">|</span></h2>
+                    <p class="hero-desc"> Hi, I’m Zaid — a Front-End Developer who builds modern, responsive, and visually engaging web experiences.
+
+I turn ideas into clean, interactive interfaces with a strong focus on design, performance, and user experience.</p>
+                    
+                    <div class="hero-actions">
+                        <a href="[YOUR RESUME LINK]" class="btn-primary ripple">Download Resume</a>
+                        <a href="#contact" class="btn-secondary ripple">Contact Me</a>
+                    </div>
+                    
+                    <div class="social-icons mt-4">
+                        <a href="https://github.com/z3wad" aria-label="GitHub" target="_blank">GH</a>
+                        <a href="https://www.linkedin.com/in/zaid-abu-awwad-19a80a369?utm_source=share_via&utm_content=profile&utm_medium=member_ios" aria-label="LinkedIn" target="_blank">IN</a>
+                        <a href="https://www.instagram.com/z4prog?igsh=Y3FsbG9rZHM4dmkx" aria-label="instagram">ing</a>
+                    </div>
+                </div>
+                
+                <div class="hero-image-wrapper" data-reveal="fade-left">
+                    <div class="glass-card image-card tilt-effect">
+                        <!-- Placeholder for Profile Image -->
+                        <div class="img-placeholder"><img src="C:\Users\User\Desktop\New folder\WhatsApp Image 2026-07-24 at 12.16.44 AM.jpeg"alt="Profile Image"></div>
+                    </div>
+                </div>
+            </div>
+            <a href="#about" class="scroll-indicator" aria-label="Scroll Down">
+                <div class="mouse"></div>
+            </a>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="section about-section">
+            <div class="container">
+                <h2 class="section-title" data-reveal="fade-up">About Me</h2>
+                
+                <div class="glass-card about-card" data-reveal="fade-up">
+                    <div class="about-grid">
+                        <div class="about-text">
+                            <p>I’m Zaid, a passionate Front-End Developer focused on building modern, responsive, and user-friendly web experiences.
+
+I specialize in creating clean interfaces using HTML, CSS, JavaScript, and modern front-end technologies. I enjoy transforming ideas and designs into interactive websites with attention to performance, usability, and visual details.
+
+I’m constantly learning and improving my skills in web development, exploring new technologies, and building projects that combine creativity with practical solutions.</p>
+                            <a href="[YOUR RESUME LINK]" class="btn-primary mt-2 ripple">Download CV</a>
+                        </div>
+                        <div class="about-info">
+                            <ul class="info-list">
+                                <li><span class="info-label">Name:</span> <span class="info-value">Zaid Khaled Abu Awwad</span></li>
+                                <li><span class="info-label">Email:</span> <span class="info-value">zabuawwad4@gmail.com</span></li>
+                                <li><span class="info-label">Phone:</span> <span class="info-value">0795105792</span></li>
+                                <li><span class="info-label">Languages:</span> <span class="info-value">English, Arabic</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS SECTION -->
+        <section id="skills" class="section">
+            <div class="container">
+                <h2 class="section-title" data-reveal="fade-up">Skills & Expertise</h2>
+                
+                <div class="skills-grid">
+                    <!-- Frontend -->
+                    <div class="glass-card skill-card tilt-effect" data-reveal="fade-up">
+                        <h3 class="skill-category">Frontend</h3>
+                        <div class="skill-item">
+                            <div class="skill-info"><span>HTML5/CSS3</span><span class="counter" data-target="95">0</span>%</div>
+                            <div class="progress-bar"><div class="progress" data-width="95%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info"><span>JavaScript (ES6+)</span><span class="counter" data-target="90">0</span>%</div>
+                            <div class="progress-bar"><div class="progress" data-width="90%"></div></div>
+                        </div>
+                    </div>
+
+                    <!-- Backend -->
+                    <div class="glass-card skill-card tilt-effect" data-reveal="fade-up" data-delay="100">
+                        <h3 class="skill-category">Backend</h3>
+                        <div class="skill-item">
+                            <div class="skill-info"><span>Node.js</span><span class="counter" data-target="5">0</span>%</div>
+                            <div class="progress-bar"><div class="progress" data-width="5%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info"><span>Python</span><span class="counter" data-target="8">0</span>%</div>
+                            <div class="progress-bar"><div class="progress" data-width="8%"></div></div>
+                        </div>
+                    </div>
+
+                    <!-- Tools/Design -->
+                    <div class="glass-card skill-card tilt-effect" data-reveal="fade-up" data-delay="200">
+                        <h3 class="skill-category">Tools & Design</h3>
+                        <div class="skill-item">
+                            <div class="skill-info"><span>Figma / UI Design</span><span class="counter" data-target="90">0</span>%</div>
+                            <div class="progress-bar"><div class="progress" data-width="90%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info"><span>Git / Webpack</span><span class="counter" data-target="88">0</span>%</div>
+                            <div class="progress-bar"><div class="progress" data-width="88%"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- EXPERIENCE & EDUCATION -->
+        <section id="experience" class="section">
+            <div class="container grid-2-col">
+                <!-- Experience -->
+                <div class="timeline-wrapper">
+                    <h2 class="section-title" data-reveal="fade-right">Experience</h2>
+                    <div class="timeline">
+                        <div class="timeline-item glass-card" data-reveal="fade-up">
+                            <div class="timeline-dot"></div>
+                            <h3 class="timeline-title">Mempership Developer</h3>
+                            <h4 class="timeline-subtitle">IEEE IU | 2026 - Present</h4>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Education -->
+                <div class="timeline-wrapper">
+                    <h2 class="section-title" data-reveal="fade-left">Education</h2>
+                    <div class="timeline">
+                        <div class="timeline-item glass-card" data-reveal="fade-up">
+                            <div class="timeline-dot"></div>
+                            <h3 class="timeline-title">Bachelor’s Degree</h3>
+                            <h4 class="timeline-subtitle">Al-Isra University | 2024 - Present </h4>
+                            <p class="timeline-text">B.Sc. in Software Engineering from Al-Isra Private University, Jordan</p>
+                        </div>
+                        <div class="timeline-item glass-card" data-reveal="fade-up">
+                            <div class="timeline-dot"></div>
+                            <h3 class="timeline-title">Software Engineering Student</h3>
+                            <h4 class="timeline-subtitle">Al-Isra University | 2024 - Present</h4>
+                            <p class="timeline-text">Currently pursuing a Bachelor’s degree in Software Engineering.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- SERVICES SECTION -->
+        <section id="services" class="section">
+            <div class="container">
+                <h2 class="section-title text-center" data-reveal="fade-up">Services</h2>
+                <div class="grid-3-col">
+                    <div class="glass-card service-card tilt-effect" data-reveal="fade-up">
+                        <h3>Web Development</h3>
+                        <p>Building responsive, fast, and accessible web applications using modern web standards.</p>
+                    </div>
+                    <div class="glass-card service-card tilt-effect" data-reveal="fade-up" data-delay="100">
+                        <h3>UI/UX Design</h3>
+                        <p>Crafting intuitive and beautiful user interfaces focused on user experience and conversion.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CERTIFICATES SECTION -->
+        <section id="certificates" class="section">
+            <div class="container">
+                <h2 class="section-title text-center" data-reveal="fade-up">Certificates</h2>
+                <div class="grid-2-col">
+                    <div class="glass-card cert-card tilt-effect" data-reveal="fade-up">
+                        <div class="cert-header">
+                            <h3>Web Development Using AI</h3>
+                            <span>14/06/2025</span>
+                        </div>
+                        <p class="cert-provider">Crown Prince Foundation</p>
+                        <img src="C:\Users\User\Desktop\New folder\port\WhatsApp Image 2026-07-25 at 5.45.07 PM (6).jpeg" alt="Certificate Image" class="cert-img">
+                        <a href="C:\Users\User\Desktop\New folder\port\WhatsApp Image 2026-07-25 at 5.45.07 PM (6).jpeg" class="btn-secondary btn-sm mt-2" target="_blank">View Certificate</a>     
+                    </div>
+                    <div class="glass-card cert-card tilt-effect" data-reveal="fade-up">
+                        <div class="cert-header">
+                            <h3>Microsoft Copilot</h3>
+                            <span>19/07/2025</span>
+                        </div>
+                        <p class="cert-provider">Crown Prince Foundation</p>
+                        <img src="C:\Users\User\Desktop\New folder\port\WhatsApp Image 2026-07-25 at 5.45.08 PM.jpeg" alt="Certificate Image" class="cert-img">
+                        <a href="C:\Users\User\Desktop\New folder\port\WhatsApp Image 2026-07-25 at 5.45.08 PM.jpeg" class="btn-secondary btn-sm mt-2" target="_blank">View Certificate</a>
+                    </div>
+                    <div class="glass-card cert-card tilt-effect" data-reveal="fade-up">
+                        <div class="cert-header">
+                            <h3>Adobe Express</h3>
+                            <span>26/07/2025</span>
+                        </div>
+                        <p class="cert-provider">Crown Prince Foundation</p>
+                        <img src="C:\Users\User\Desktop\New folder\port\WhatsApp Image 2026-07-25 at 5.45.08 PM (1).jpeg" alt="Certificate Image" class="cert-img">
+                        <a href="C:\Users\User\Desktop\New folder\port\WhatsApp Image 2026-07-25 at 5.45.08 PM (1).jpeg" class="btn-secondary btn-sm mt-2" target="_blank">View Certificate</a>
+                    </div>
+                    <div class="glass-card cert-card tilt-effect" data-reveal="fade-up">
+                        <div class="cert-header">
+                            <h3>programming using c# </h3>
+                            <span>14/05/2026</span>
+                        </div>
+                        <p class="cert-provider">AL Isra University</p>
+                        <img src="C:\Users\User\Desktop\New folder\port\WhatsApp Image 2026-07-25 at 5.45.07 PM (2).jpeg" alt="Certificate Image" class="cert-img">
+                        <a href="C:\Users\User\Desktop\New folder\port\WhatsApp Image 2026-07-25 at 5.45.07 PM (2).jpeg" class="btn-secondary btn-sm mt-2" target="_blank">View Certificate</a>
+                    </div>
+                    <div class="glass-card cert-card tilt-effect" data-reveal="fade-up">
+                        <div class="cert-header">
+                            <h3>cCertificate Of Attendance</h3>
+                            <span>14/05/2026</span>
+                        </div>
+                        <p class="cert-provider">CODEgy</p>
+                        <img src="C:\Users\User\Desktop\New folder\port\WhatsApp Image 2026-07-25 at 5.45.07 PM (5).jpeg" alt="Certificate Image" class="cert-img">
+                        <a href="C:\Users\User\Desktop\New folder\port\WhatsApp Image 2026-07-25 at 5.45.07 PM (5).jpeg" class="btn-secondary btn-sm mt-2" target="_blank">View Certificate</a>
+                    </div>
+                    <div class="glass-card cert-card tilt-effect" data-reveal="fade-up">
+                        <div class="cert-header">
+                            <h3>Data Science Essentials with Python</h3>
+                            <span>21/05/2026</span>
+                        </div>
+                        <p class="cert-provider">Cisco</p>
+                        <img src="C:\Users\User\Desktop\New folder\port\WhatsApp Image 2026-07-25 at 5.45.07 PM (4).jpeg" alt="Certificate Image" class="cert-img">
+                        <a href="C:\Users\User\Desktop\New folder\port\WhatsApp Image 2026-07-25 at 5.45.07 PM (4).jpeg" class="btn-secondary btn-sm mt-2" target="_blank">View Certificate</a>
+                    </div>
+                    <div class="glass-card cert-card tilt-effect" data-reveal="fade-up" data-delay="100">
+                        <div class="cert-header">
+                            <h3>Programming Fundamentals</h3>
+                            <span>09/06/2026</span>
+                        </div>
+                        <p class="cert-provider">JoCodes</p>
+                        <img src="C:\Users\User\Desktop\New folder\port\WhatsApp Image 2026-07-25 at 5.45.07 PM (3).jpeg" alt="Certificate Image" class="cert-img">
+                        <a href="C:\Users\User\Desktop\New folder\port\WhatsApp Image 2026-07-25 at 5.45.07 PM (3).jpeg" class="btn-secondary btn-sm mt-2" target="_blank">View Certificate</a>
+                    </div>
+                    <div class="glass-card cert-card tilt-effect" data-reveal="fade-up" data-delay="100">
+                        <div class="cert-header">
+                            <h3>CERTIFICATE OF APPRECIATION</h3>
+                            <span>26/06/2026</span>
+                        </div>
+                        <p class="cert-provider">Flasha Academy</p>
+                        <img src="C:\Users\User\Desktop\New folder\port\WhatsApp Image 2026-07-25 at 5.45.07 PM (1).jpeg" alt="Certificate Image" class="cert-img">
+                        <a href="C:\Users\User\Desktop\New folder\port\WhatsApp Image 2026-07-25 at 5.45.07 PM (1).jpeg" class="btn-secondary btn-sm mt-2" target="_blank">View Certificate</a>
+                    </div>
+                    <div class="glass-card cert-card tilt-effect" data-reveal="fade-up" data-delay="100">
+                        <div class="cert-header">
+                            <h3>CERTIFICATE OF ACHIEVEMENT</h3>
+                            <span>04/07/2026</span>
+                        </div>
+                        <p class="cert-provider">Step By Step</p>
+                        <img src="C:\Users\User\Desktop\New folder\port\WhatsApp Image 2026-07-25 at 5.45.07 PM.jpeg" alt="Certificate Image" class="cert-img">
+                        <a href="C:\Users\User\Desktop\New folder\port\WhatsApp Image 2026-07-25 at 5.45.07 PM.jpeg" class="btn-secondary btn-sm mt-2" target="_blank">View Certificate</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="section contact-section">
+            <div class="container grid-2-col">
+                <div class="contact-info" data-reveal="fade-right">
+                    <h2 class="section-title">Get In Touch</h2>
+                    <p class="contact-desc">Ready to start your next project? Let's build something amazing together.</p>
+                    
+                    <ul class="contact-list">
+                        <li>
+                            <span class="contact-icon">📧</span>
+                            <div>
+                                <h4>Email</h4>
+                                <p>zabuawwad4@gmail.com</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="contact-icon">📱</span>
+                            <div>
+                                <h4>Phone</h4>
+                                <p> 0795105792 </p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-top grid-3-col">
+                <div class="footer-brand">
+                    <img src="C:\Users\User\Desktop\New folder\WhatsApp Image 2026-07-24 at 12.16.44 AM.jpeg" alt="Logo" class="footer-logo">
+                    <p>Premium solutions for modern brands.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <a href="#about">About</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-social">
+                    <h4>Connect</h4>
+                    <a href="https://github.com/z3wad" target="_blank">GitHub</a>
+                    <a href="https://www.linkedin.com/in/z3wad" target="_blank">LinkedIn</a>
+                    <a href="https://www.instagram.com/z4prog" target="_blank">Instagram</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear"></span> ZAID ABU AWWAD . All rights reserved.</p>
+                <button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts linked in correct order -->
+    <script src="js/navbar.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
